@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Cheating Detection System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="p5/p5.min.js"></script>
+    <script src="p5/p5.dom.min.js"></script>
+    <script type="text/javascript" src="https://unpkg.com/ml5@0.2.1/dist/ml5.min.js"></script>
+
+    <script src="sketch.js"></script>
+    <script type="text/javascript" src="script.js"></script>
+  </head>
+  <body>
+      <h1 class="header">AI-Powered Cheating Detection System</h1>
+      <p class="discribtion">Monitor and detect cheating behavior in real-time during exams or assessments.</p>
+      <h2 class="modelReady">Model is being loaded</h2>
+      <h2 class="videoReady">Video is being prepared</h2>
+
+
+      <h3 class="statment">The system has detected:
+        <span id="result">___</span> with a confidence of
+        <span id="probability">___</span>
+      </h3>
+
+      <button type="button" class="classA">Add <span id="labelA">Cheating</span> <span id="classACounter">0</span></button>
+      <button type="button" class="classB">Add <span id="labelB">Not Cheating</span> <span id="classBCounter">0</span></button>
+      <button type="button" class="predict">Start Prediction</button>
+      <button type="button" class="stop">Stop Prediction</button>
+  </body>
+</html>

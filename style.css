@@ -1,0 +1,60 @@
+body {
+  background-color: #8d1b3d; /* Maroon color of the Qatari flag */
+  font-family: Arial, sans-serif;
+  color: #f0e6e6; /* Light pinkish-white for better readability */
+  margin: 0;
+  padding: 0;
+}
+
+h1.header {
+  font-size: 2.5em;
+  text-align: center;
+  margin-top: 20px;
+}
+
+p.discribtion {
+  font-size: 1.2em;
+  text-align: center;
+  margin: 10px 0 30px 0;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 10px 20px;
+  margin: 10px;
+  text-align: center;
+}
+
+button.classA {
+  background-color: #d9534f; /* Softer red for better contrast */
+}
+
+button.classB {
+  background-color: #5cb85c; /* Softer green for better contrast */
+}
+
+button.predict, button.stop {
+  background-color: #333333; /* Dark gray for less harsh contrast */
+}
+
+button.stop {
+  background-color: #555555; /* Dark gray */
+}
+
+#classACounter, #classBCounter {
+  background-color: #f0e6e6; /* Light pinkish-white for consistency */
+  color: #8d1b3d; /* Maroon remains the same */
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+canvas {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
